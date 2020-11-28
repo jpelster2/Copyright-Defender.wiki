@@ -16,5 +16,5 @@ TBD
 TBD
 # Strategy:
 TBD
-#Slogan:
+# Slogan:
 "Collectively defending copyright for individuals and small businesses"
