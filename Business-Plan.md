@@ -13,6 +13,11 @@ Our mission is to protect individual creators and small businesses from copyrigh
 # External Opportunities that Exist:
 TBD
 # Teams:
+## James Pelster
+My background is in computer science and open source software development, and have been programming as a hobby for 8 years. My strengths will be useful in designing the software to track copyright flags on videos and other content, analyze the cases to see how similar they are to other cases we've handled, as well as various other aspects that can help us determine if we have solid legal grounds to assist the client. Furthermore, because I'm familiar with open source software and licensing, I can make our database software and analysis tools visible to clients, improving transparency. In addition, I may be able to license out any proprietary pieces of our tools/software to other companies like ours, earning us a secondary revenue source to further fund our business.
+## Osiel Espanial Castillo
+I am a current CSU East Bay student majoring in Computer Science. I previously studied at SJSU, SJCC, and EVC. While not in school, I work different jobs, from restaurants to bookstores to retail stores. Working these jobs, a common phrase used to describe me was "quiet but hard-working". Indeed, hard work is one of the strengths that I possess. In addition, working these jobs has made me experienced in customer service. Also, since I have friends and family who are trying to become online content creators, I am invested in protecting their work.
+## Godfrey Agyekum
 TBD
 # Strategy:
 TBD
