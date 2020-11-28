@@ -18,7 +18,9 @@ My background is in computer science and open source software development, and h
 ## Osiel Espanial Castillo
 I am a current CSU East Bay student majoring in Computer Science. I previously studied at SJSU, SJCC, and EVC. While not in school, I work different jobs, from restaurants to bookstores to retail stores. Working these jobs, a common phrase used to describe me was "quiet but hard-working". Indeed, hard work is one of the strengths that I possess. In addition, working these jobs has made me experienced in customer service. Also, since I have friends and family who are trying to become online content creators, I am invested in protecting their work.
 ## Godfrey Agyekum
-TBD
+In 2015, I decided to pursue Computer Networking as a career. I attended Santa Rosa Junior College right after I arrived in the United States from Ghana. I was at the SRJC for 3 years and transferred to CSUEB to complete the milestone. I've been lucky to have a few hands on experience both in school and outside. I worked as an ISP tech for a startup company for almost 4 months. The closer I get to my goals the more interest I build. My overall goal is to acquire enough knowledge here in the United States and then go back to Ghana to share with my people. I'm motivated by amount of resources at my disposal and excited for every single challenge ahead of me. My position here has been nothing but an eye opener. My ability to visualize and create shortcuts to difficult tasks makes my presence in every barrier we have faced as a company nothing but a learning lesson. If I had to choose any where to exhibit my skills I will still choose Copyright Defender.
+## Josh Cinco
+N/A
 # Strategy:
 TBD
 # Slogan:
