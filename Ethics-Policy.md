@@ -2,12 +2,16 @@
 ## Objectives of Copyright Defender
 We will assess the effectiveness of copyright defense in view of the following objectives. We believe that copyright defense should:
 ### 1. Empower Creators
+***
 We believe that there is currently a power dynamic when it comes to creators on the Internet. Many creators walk on theoretical thin ice as they struggle to balance creating content that fulfills their vision while also skirting around loosely defined, yet arbitrarily enforced copyright laws. Copyright Defender seeks to upturn this dynamic, and restore power to creators, by giving them the breathing room to express themselves freely, and present their complete vision.
 ### 2. Perpetuate creative freedom and integrity
+***
 We strive to give creators the freedom to produce the content that best fits their vision. We, however, understand that some creators can abuse these freedoms and end up infringing on the legitimate copyrights of others. We stand for integrity, and will not tolerate the abuse of our service. 
 ### 3. Maintain Creators’ privacy
+***
 Being a creator means putting a lot of yourself out there, and engaging in litigation over a copyright claim can be even more invasive to one’s privacy. At Copyright Defender, we are committed to reducing this invasiveness by only requesting the information that is absolutely critical to our services, and assign cases to individual employees to reduce cross-talk of information.  We also believe that transparency is tantamount, and disclose exactly how we use our users’ data, and give users control over that use.
 ### 4. Be made available for all users
+***
 We seek to provide an affordable service for users at all points in their journey. We do not want any creators to give up on their goals due to fears of demonetization or their channels being banned due to false copyright claims. We also want to open up the creative space for those who may be weary of joining because of these same issues.
 
 
