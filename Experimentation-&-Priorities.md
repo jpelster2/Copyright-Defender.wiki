@@ -5,4 +5,4 @@
 * Advertise to small creators in general.
 
 # Priorities
-Finding copyright lawyers who will do work for cheap is important, but we also want to be sure they can do their job well. For that reason, I think our top priority is promoting our service as much as possible, so finding a well-known creator to work with us would be a huge boon for building our client-base early on.
+Finding copyright lawyers who will do work for cheap is important, but we also want to be sure they can do their job well. For that reason, I think our top priority is promoting our service as much as possible and securing funding, so finding a well-known creator to work with us would be a huge boon for building our client-base early on. Once we have our initial funding, we can seek out more stable sources of revenue and work with lawyers and law offices more closely.
