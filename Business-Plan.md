@@ -11,7 +11,7 @@ Our values are upholding creative freedom, as well as works of critique and paro
 
 Our mission is to protect individual creators and small businesses from copyright infringement and false copyright claims by helping them afford the ability to fight back.
 # External Opportunities that Exist:
-TBD
+There are several major websites which rely heavily on automated analysis of copyrighted material to flag and take down infringing videos, such as YouTube, which has a fairly comprehensive "Content ID" database. We could potentially partner with these websites directly in order to make use of their automated database of videos where copyrighted material has been identified, so that we can more easily research our cases, and we won't need to completely start from scratch in identifying the source of any copyrighted work being infringed.
 # Teams:
 ## James Pelster
 My background is in computer science and open source software development, and have been programming as a hobby for 8 years. My strengths will be useful in designing the software to track copyright flags on videos and other content, analyze the cases to see how similar they are to other cases we've handled, as well as various other aspects that can help us determine if we have solid legal grounds to assist the client. Furthermore, because I'm familiar with open source software and licensing, I can make our database software and analysis tools visible to clients, improving transparency. In addition, I may be able to license out any proprietary pieces of our tools/software to other companies like ours, earning us a secondary revenue source to further fund our business.
